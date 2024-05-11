@@ -37,7 +37,6 @@
 
 * Implement a high-availability concept
 * Prepare for dynamic themes
-* Continue to work on performance improvements to ensure Gitea performs even better on low-powered hardware
 
 # Roadmap for 2023
 
@@ -56,7 +55,7 @@
 
 ## Scalability
 
-* Continue to work on performance improvements to ensure Gitea performs even better on low-powered hardware
+* ~Continue to work on performance improvements to ensure Gitea performs even better on low-powered hardware~
 * Implement a high-availability concept (On the progress)
 * Prepare for dynamic themes
 
