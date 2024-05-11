@@ -23,6 +23,11 @@
 * Automation for projects
 * Column mode for projects
 
+## Packages
+
+* Fix the parallel problems
+* Improve permissions check
+
 ## Buildability
 
 * Reduce CI build times
