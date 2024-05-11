@@ -31,9 +31,7 @@
 
 ## Readability
 
-* Introduce an RFC process to be discussed with appropriate working groups and the TOC for large features
-* Refactor UI to allow for improved accessiblity and usability
-* Provide versioned documentation
+* Refactor UI to allow for improved usability and accessiblity 
 
 ## Scalability
 
