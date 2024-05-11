@@ -51,13 +51,13 @@
 ## Readability
 
 * ~Introduce an RFC process to be discussed with appropriate working groups and the TOC for large features~
-* Refactor UI to allow for improved accessiblity and usability
+* Refactor UI to allow for improved accessiblity and usability (On the progress)
 * ~Provide versioned documentation~
 
 ## Scalability
 
 * Continue to work on performance improvements to ensure Gitea performs even better on low-powered hardware
-* Implement a high-availability concept
+* Implement a high-availability concept (On the progress)
 * Prepare for dynamic themes
 
 ## CI/CD
