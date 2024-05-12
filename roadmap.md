@@ -43,6 +43,10 @@
 * Implement a high-availability concept
 * Prepare for dynamic themes
 
+## Documentations
+
+* Improve documentations
+
 # Roadmap for 2023
 
 ## Buildability
